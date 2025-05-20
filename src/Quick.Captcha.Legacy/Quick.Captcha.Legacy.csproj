@@ -8,5 +8,7 @@
 		<Description>Captcha library for .NET Framework.  供.NET Framework使用的验证码库。</Description>
 		<Product>Quick.Captcha</Product>
 		<Version>1.0.0</Version>
+    <PackageProjectUrl>https://cnb.cool/scbeta/Quick.Captcha</PackageProjectUrl>
+		<RepositoryUrl>https://cnb.cool/scbeta/Quick.Captcha</RepositoryUrl>
   </PropertyGroup>
 </Project>
